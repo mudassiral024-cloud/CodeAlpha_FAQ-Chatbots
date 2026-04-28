@@ -1,0 +1,148 @@
+[
+  {
+    "category": "Account & Registration",
+    "questions": [
+      {
+        "question": "How do I create an account?",
+        "answer": "To create an account, click the 'Sign Up' button on the top-right corner of our homepage. Fill in your name, email address, and choose a strong password. You'll receive a verification email — click the link inside to activate your account. The whole process takes less than 2 minutes!"
+      },
+      {
+        "question": "How do I reset my password?",
+        "answer": "Go to the login page and click 'Forgot Password'. Enter the email address associated with your account, and we'll send you a password reset link. The link is valid for 24 hours. If you don't see the email, please check your spam/junk folder."
+      },
+      {
+        "question": "Can I change my email address?",
+        "answer": "Yes! Navigate to Settings → Account → Email. Enter your new email address and confirm with your current password. A verification email will be sent to your new address. Your old email will remain active until the new one is verified."
+      },
+      {
+        "question": "How do I delete my account?",
+        "answer": "We're sorry to see you go! To delete your account, go to Settings → Account → Delete Account. You'll need to confirm your password and the deletion reason. Please note that account deletion is permanent and all your data will be erased within 30 days."
+      },
+      {
+        "question": "Can I have multiple accounts?",
+        "answer": "Our policy allows one account per person. Having multiple accounts may lead to suspension. If you need separate workspaces, consider using our 'Teams' feature which lets you manage multiple projects under a single account."
+      }
+    ]
+  },
+  {
+    "category": "Billing & Payments",
+    "questions": [
+      {
+        "question": "What payment methods do you accept?",
+        "answer": "We accept all major credit and debit cards (Visa, Mastercard, American Express), PayPal, Apple Pay, Google Pay, and bank transfers for annual plans. All payments are processed securely through our PCI-compliant payment gateway."
+      },
+      {
+        "question": "How do I get a refund?",
+        "answer": "We offer a 30-day money-back guarantee on all plans. To request a refund, contact our support team via the Help Center or email billing@example.com with your order ID. Refunds are typically processed within 5-7 business days."
+      },
+      {
+        "question": "Can I upgrade or downgrade my plan?",
+        "answer": "Absolutely! Go to Settings → Billing → Change Plan. When upgrading, you'll be charged a prorated amount for the remainder of your billing cycle. When downgrading, the new rate applies at the start of your next billing period."
+      },
+      {
+        "question": "Where can I find my invoice?",
+        "answer": "All invoices are available in Settings → Billing → Invoice History. You can download them as PDF files. Invoices are also automatically emailed to your registered email address after each payment."
+      },
+      {
+        "question": "Do you offer discounts for students or non-profits?",
+        "answer": "Yes! We offer 50% off for verified students and 30% off for registered non-profit organizations. To apply, visit our Discounts page and submit proof of eligibility. Discounts are applied within 48 hours of verification."
+      }
+    ]
+  },
+  {
+    "category": "Product Features",
+    "questions": [
+      {
+        "question": "What features are included in the free plan?",
+        "answer": "The free plan includes up to 3 projects, 1GB storage, basic analytics, email support, and access to our community forum. It's perfect for individuals and small personal projects. You can upgrade anytime to unlock more features."
+      },
+      {
+        "question": "How does the collaboration feature work?",
+        "answer": "Our collaboration feature allows you to invite team members to your workspace. You can set role-based permissions (Admin, Editor, Viewer), share files in real-time, leave comments, and track changes. It supports up to 50 collaborators on our Pro plan."
+      },
+      {
+        "question": "Is there a mobile app available?",
+        "answer": "Yes! Our mobile app is available for both iOS and Android. Download it from the App Store or Google Play Store. The mobile app supports all core features including real-time notifications, project management, and file uploads."
+      },
+      {
+        "question": "Can I integrate with other tools?",
+        "answer": "We offer integrations with 100+ popular tools including Slack, Google Workspace, Microsoft 365, Trello, Jira, GitHub, and Zapier. Visit Settings → Integrations to browse and connect your favorite tools."
+      },
+      {
+        "question": "Do you support dark mode?",
+        "answer": "Yes, we support dark mode! Go to Settings → Appearance and toggle 'Dark Mode'. You can also set it to 'Auto' which will follow your system preferences. Dark mode is available on both web and mobile platforms."
+      },
+      {
+        "question": "What file formats can I upload?",
+        "answer": "We support a wide range of file formats including documents (PDF, DOCX, TXT), images (JPG, PNG, SVG, GIF), spreadsheets (XLSX, CSV), presentations (PPTX), and code files. The maximum file size is 100MB on the free plan and 2GB on Pro."
+      }
+    ]
+  },
+  {
+    "category": "Technical Support",
+    "questions": [
+      {
+        "question": "Why is the website loading slowly?",
+        "answer": "Slow loading can be caused by several factors: your internet connection, browser cache, or temporary server issues. Try clearing your browser cache, disabling extensions, or switching to a different browser. If the problem persists, check our status page at status.example.com."
+      },
+      {
+        "question": "I'm getting an error message. What should I do?",
+        "answer": "Please note the exact error message or code displayed. Try refreshing the page or logging out and back in. If the error continues, contact our support team with a screenshot of the error, your browser version, and the steps that led to the error."
+      },
+      {
+        "question": "How do I export my data?",
+        "answer": "Go to Settings → Data → Export. You can export your data in multiple formats (JSON, CSV, or ZIP). Depending on your data size, the export may take a few minutes. You'll receive an email with a download link once your export is ready."
+      },
+      {
+        "question": "Is my data secure?",
+        "answer": "Absolutely! We use industry-standard AES-256 encryption for data at rest and TLS 1.3 for data in transit. Our infrastructure is hosted on AWS with SOC 2 Type II certification. We also offer two-factor authentication (2FA) for an extra layer of security."
+      },
+      {
+        "question": "What browsers are supported?",
+        "answer": "We support the latest two versions of Chrome, Firefox, Safari, and Microsoft Edge. For the best experience, we recommend using Chrome or Firefox. Internet Explorer is not supported."
+      }
+    ]
+  },
+  {
+    "category": "Shipping & Orders",
+    "questions": [
+      {
+        "question": "How long does shipping take?",
+        "answer": "Standard shipping takes 5-7 business days within the US. Express shipping (2-3 business days) and overnight shipping options are also available at checkout. International shipping typically takes 10-15 business days depending on the destination."
+      },
+      {
+        "question": "How can I track my order?",
+        "answer": "Once your order ships, you'll receive a tracking number via email. You can also track your order by logging into your account and visiting 'My Orders'. Click on the specific order to see real-time tracking updates."
+      },
+      {
+        "question": "What is your return policy?",
+        "answer": "We accept returns within 30 days of delivery for unused items in original packaging. To initiate a return, go to 'My Orders', select the item, and click 'Request Return'. We provide free return shipping labels for defective products."
+      },
+      {
+        "question": "Do you ship internationally?",
+        "answer": "Yes, we ship to over 50 countries worldwide. International shipping rates and delivery times vary by destination. Import duties and taxes may apply and are the responsibility of the recipient. Check our Shipping page for details."
+      }
+    ]
+  },
+  {
+    "category": "General",
+    "questions": [
+      {
+        "question": "How do I contact customer support?",
+        "answer": "You can reach us through multiple channels: Live Chat (available 24/7 on our website), Email (support@example.com — response within 4 hours), Phone (1-800-EXAMPLE — Mon-Fri 9AM-6PM EST), or through our social media handles @ExampleSupport."
+      },
+      {
+        "question": "What are your business hours?",
+        "answer": "Our live chat support is available 24/7. Phone support is available Monday through Friday, 9 AM to 6 PM EST. Email support operates around the clock with a typical response time of 4 hours during business days."
+      },
+      {
+        "question": "Where is your company located?",
+        "answer": "Our headquarters is in San Francisco, California, with additional offices in New York, London, and Singapore. We serve customers globally and have team members across 20+ countries."
+      },
+      {
+        "question": "Do you have a community forum?",
+        "answer": "Yes! Our community forum is a great place to connect with other users, share tips, ask questions, and get help. Visit community.example.com to join. We also have an active Discord server with over 10,000 members."
+      }
+    ]
+  }
+]
